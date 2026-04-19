@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">용돈 관리자</string>
+    <string name="open">Open Navigation</string>
+    <string name="close">Close Navigation</string>
+    <string name="php_server_url">https://yesy.kr/api/api.php</string>
+    <string name="default_web_client_id">365859889814-4dhlp3neagoulntmn4h67gco8clr00f9.apps.googleusercontent.com</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">대시보드</string>
+    <string name="nav_add_tx">거래 추가</string>
+    <string name="nav_analysis">지출 분석</string>
+    <string name="nav_goals">저축 목표</string>
+    <string name="nav_settings">설정</string>
+
+    <!-- Home -->
+    <string name="welcome_msg">안녕하세요, %1$s님!</string>
+    <string name="login_required">로그인이 필요합니다.</string>
+    <string name="home_empty">로그인하여 나의 금전 기록을 관리하세요.</string>
+    <string name="delete_record">기록 삭제</string>
+    <string name="delete_confirm">이 거래 내역을 삭제하시겠습니까?</string>
+    <string name="delete_success">삭제되었습니다.</string>
+    <string name="error_response">응답 오류</string>
+    <string name="error_network">네트워크 오류</string>
+    <string name="no_recent_history">최근 내역이 없습니다.</string>
+
+    <!-- MyMoney (Add Tx) -->
+    <string name="add_tx_title">거래 내역 추가</string>
+    <string name="expense">지출</string>
+    <string name="income">수입</string>
+    <string name="amount_input_hint">금액 입력</string>
+    <string name="memo">메모</string>
+    <string name="memo_hint">내용을 입력하세요</string>
+    <string name="save">저장</string>
+    <string name="cancel">취소</string>
+    <string name="msg_login_first">먼저 로그인해 주세요.</string>
+    <string name="msg_input_all">금액과 내용을 모두 입력하세요.</string>
+    <string name="msg_save_success">성공적으로 기록되었습니다!</string>
+
+    <!-- Goals -->
+    <string name="goal_add_title">새 목표 추가</string>
+    <string name="goal_name_hint">목표 이름 (예: 새 노트북)</string>
+    <string name="goal_target_hint">목표 금액 (₩)</string>
+    <string name="add">추가</string>
+    <string name="goal_added">목표가 추가되었습니다.</string>
+    <string name="goal_achieved_title">목표 달성!</string>
+    <string name="goal_achieved_msg">축하합니다! \'%1$s\' 목표를 달성했습니다.</string>
+
+    <!-- Settings -->
+    <string name="settings_server">백엔드 서버 설정</string>
+    <string name="settings_server_desc">서버 URL은 strings.xml에서 변경 가능합니다.</string>
+    <string name="settings_notif">알림 설정</string>
+    <string name="settings_goal_notif">목표 달성 알림</string>
+    <string name="settings_auto_delete">목표가 달성되면 자동으로 삭제됩니다.</string>
+    <string name="settings_language">언어 설정</string>
+</resources>

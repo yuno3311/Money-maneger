@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_home" android:title="Home (홈)" android:icon="@android:drawable/ic_menu_today" />
+        <item android:id="@+id/nav_mymoney" android:title="My Money (기록)" android:icon="@android:drawable/ic_menu_edit" />
+        <item android:id="@+id/nav_account" android:title="My Account (계정)" android:icon="@android:drawable/ic_menu_myplaces" />
+    </group>
+    <item android:title="Preferences">
+        <menu>
+            <item android:id="@+id/nav_settings" android:title="Settings (설정)" android:icon="@android:drawable/ic_menu_preferences" />
+            <item android:id="@+id/nav_about" android:title="About (앱 정보)" android:icon="@android:drawable/ic_menu_info_details" />
+        </menu>
+    </item>
+</menu>

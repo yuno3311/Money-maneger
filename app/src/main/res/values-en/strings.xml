@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Pocket Manager</string>
+    <string name="open">Open Navigation</string>
+    <string name="close">Close Navigation</string>
+    <string name="php_server_url">https://yesy.kr/api/api.php</string>
+    <string name="default_web_client_id">365859889814-4dhlp3neagoulntmn4h67gco8clr00f9.apps.googleusercontent.com</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_add_tx">Add Transaction</string>
+    <string name="nav_analysis">Analysis</string>
+    <string name="nav_goals">Savings Goals</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="welcome_msg">Hello, %1$s!</string>
+    <string name="login_required">Login Required.</string>
+    <string name="home_empty">Log in to manage your money records.</string>
+    <string name="delete_record">Delete Record</string>
+    <string name="delete_confirm">Do you want to delete this transaction?</string>
+    <string name="delete_success">Deleted successfully.</string>
+    <string name="error_response">Response Error</string>
+    <string name="error_network">Network Error</string>
+    <string name="no_recent_history">No recent history.</string>
+
+    <!-- MyMoney (Add Tx) -->
+    <string name="add_tx_title">Add Transaction</string>
+    <string name="expense">Expense</string>
+    <string name="income">Income</string>
+    <string name="amount_input_hint">Amount</string>
+    <string name="memo">Memo</string>
+    <string name="memo_hint">Enter description</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="msg_login_first">Please login first.</string>
+    <string name="msg_input_all">Please enter both amount and memo.</string>
+    <string name="msg_save_success">Recorded successfully!</string>
+
+    <!-- Goals -->
+    <string name="goal_add_title">Add New Goal</string>
+    <string name="goal_name_hint">Goal Name (e.g., New Laptop)</string>
+    <string name="goal_target_hint">Target Amount ($)</string>
+    <string name="add">Add</string>
+    <string name="goal_added">Goal added successfully.</string>
+    <string name="goal_achieved_title">Goal Achieved!</string>
+    <string name="goal_achieved_msg">Congratulations! You reached your \'%1$s\' goal.</string>
+
+    <!-- Settings -->
+    <string name="settings_server">Backend Server Settings</string>
+    <string name="settings_server_desc">Server URL can be changed in strings.xml.</string>
+    <string name="settings_notif">Notification Settings</string>
+    <string name="settings_goal_notif">Goal Achievement Alerts</string>
+    <string name="settings_auto_delete">Goals are deleted automatically once achieved.</string>
+    <string name="settings_language">Language Settings</string>
+</resources>
